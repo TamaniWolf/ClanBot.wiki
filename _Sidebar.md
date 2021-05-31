@@ -3,7 +3,7 @@
 **[Home](Home)**<br>
 **[Installation](Installation)**<br>
 **[Configs](Configs)**<br>
-##Commands
+## Commands
  ### User
  **[Fun](Fun)**<br>
  ### Admin

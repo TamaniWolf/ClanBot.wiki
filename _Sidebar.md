@@ -5,6 +5,6 @@
 **[Configs](Configs)**<br>
 ## Commands
 #### User
-**[Fun](Fun)**<br>
+**[Normal & Fun](Fun)**<br>
 #### Admin
 **[Config](Config)**<br>

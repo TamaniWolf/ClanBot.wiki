@@ -10,7 +10,7 @@ https://nodejs.org/en/download/
 
 ### Installation
 
-To set up Royalbot, download the latest repository ZIP by asking Tamni Wolf
+To set up Royalbot, download the latest repository ZIP
     
 Once installed, enter the directory and install the dependencies:
 

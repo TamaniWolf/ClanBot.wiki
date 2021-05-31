@@ -8,3 +8,4 @@
 **[Normal & Fun](Fun)**<br>
 #### Admin
 **[Config](Config)**<br>
+**[Misc](Misc)**<br>

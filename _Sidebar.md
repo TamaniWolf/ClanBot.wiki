@@ -4,7 +4,7 @@
 - [Installation](Installation)
 - [Configs](Configs)
 - [Commands](Commands)
-    ## User
-    - [Fun](Fun)
-    ## Admin
-    - [Config](Config)
+## User
+- [Fun](Fun)
+## Admin
+- [Config](Config)

@@ -1,10 +1,10 @@
 # Wiki Index
 
-- [Home](Home)
-- [Installation](Installation)
-- [Configs](Configs)
-- [Commands](Commands)
+- **[Home](Home)**
+- **[Installation](Installation)**
+- **[Configs](Configs)**
+- **[Commands](Commands)**
 ### User
-- [Fun](Fun)
+- **[Fun](Fun)**
 ### Admin
-- [Config](Config)
+- **[Config](Config)**

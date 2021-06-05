@@ -1,5 +1,5 @@
 ClanBot currently has 7 config files.
-```
+
 In the Main directory:
 '.env' with all "one time" setup settings,
 In ./config directory:
@@ -9,4 +9,3 @@ In ./config directory:
 'roles.json' roles to use.
 'discord_mentions.json' Twitch channels to be promoted in Discord.
 'jobs.json' jobs to pick.
-```

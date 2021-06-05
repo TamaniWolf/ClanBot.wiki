@@ -58,7 +58,7 @@ https://id.twitch.tv/oauth2/authorize?client_id=<YOUR_CLIENT_ID_HERE>&response_t
 Replace `<YOUR_CLIENT_ID_HERE>` with your Application Client ID and hit enter,
 You will be redirected and asked to `authorize` on which you will need to click.
 
-You can grab the `access_token` from the redirect URL in your browser, and store it as `TWITCH_OAUTH_TOKEN` in .env . 
+You can grab the `access_token=<YOUR_ACCESS_TOKEN>=&token_type=bearer` from the redirect URL in your browser, and store it as `TWITCH_OAUTH_TOKEN` in .env . 
 
 ### Configuration
  

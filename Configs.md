@@ -1,4 +1,4 @@
-###Configs
+### Configs
 <br>ClanBot currently has 7 config files.
 
 <br>In the Main directory:

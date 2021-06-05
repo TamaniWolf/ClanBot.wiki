@@ -10,16 +10,16 @@ https://nodejs.org/en/download/
 
 ### Installation
 
-To set up Royalbot, download the latest repository ZIP and unzip it
+To set up Clanbot, download the latest repository ZIP and unzip it
     
 Once unzipped, enter the directory and install the dependencies:
 
-    cd RoyalBot
+    cd ClanBot
     npm install
 
 I recommend to use pnpm for space efficiency of the dependencies:
 
-    cd RoyalBot
+    cd ClanBot
     npm i g- pnpm
     pnpm i -g <package>
 
@@ -70,7 +70,7 @@ You will also need the `client_secret`. You will find it at the Twitch developer
 
 ### Configuration
  
-To configure RoyalBot, use the included `config.json` and `.env` and enter or customize the values in the file.
+To configure ClanBot, use the included `config.json` and `.env` and enter or customize the values in the file.
 
 ```json
 {
@@ -118,7 +118,7 @@ Configuration options explained:
 |`profilenewcommand`| |Controlled by command! Turn ON/OFF command to create user profile.|
 |`lang`| |Set's the language the bot will "speak" in the chat|
 
-### Starting RoyalBot
+### Starting ClanBot
 
 Once the application has been configured, start it using `node` from the installation directory:
 
@@ -126,13 +126,13 @@ Once the application has been configured, start it using `node` from the install
 
 Or with pm2.
 
-    pm2 start royalbot.js
+    pm2 start clanbot.js
 
 Or on Linux with script
 
     ./start.sh
   
-### Inviting RoyalBot
+### Inviting ClanBot
 
 Send the following link to the admin of a Discord server to let them invite the Bot:
 

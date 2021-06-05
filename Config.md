@@ -1,5 +1,5 @@
 #### Config
-Default is `false` with exception of `editconfig` `ping`, `shutdown`, `reload`, `restart`, `help` and `adminhelp`.
+Default is `off` with exception of `editconfig` `ping`, `shutdown`, `reload`, `restart`, `help` and `adminhelp`.
 on is = '`true`'
 off is = '`false`'
 |Command|Arg0|Arg1|Description|

@@ -1,4 +1,4 @@
-#### Config
+## Config
 Type `c.config` and an Argument from `Arg0` to define for what setting you want to do changes and then `on` or `off` to trun this settings on or  off.
 <br>   `c.config joinprofile on`
 

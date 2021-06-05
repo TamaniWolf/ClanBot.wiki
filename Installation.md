@@ -66,7 +66,7 @@ To configure RoyalBot, use the included `config.json` and `.env` and enter or cu
 
 ```json
 {
-  "twitch_channels": "<REPLACE_ME>, <REPLACE_ME_2>"
+  "twitch_channels": "<REPLACE_ME>, <REPLACE_ME_2>",
   "twitch_check_interval_ms": 60000,
   "twitch_use_boxart": false,
   "set": {

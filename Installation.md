@@ -66,10 +66,7 @@ To configure RoyalBot, use the included `config.json` and `.env` and enter or cu
 
 ```json
 {
-  "discord_mentions": {
-    "twitch-name-1": "everyone",
-    "twitch-name-2": "here"
-  },
+  "twitch_channels": "<REPLACE_ME>, <REPLACE_ME_2>"
   "twitch_check_interval_ms": 60000,
   "twitch_use_boxart": false,
   "set": {
@@ -80,18 +77,17 @@ To configure RoyalBot, use the included `config.json` and `.env` and enter or cu
 ```    
 ```json
 //For Settings in .env use (process.env.) and (config.) in Config.json
-//-- Royal Bot --//
-TOKEN = <replace me>
-PREFIX = <replace me>
-IP = <replace me>
-MCSNAME = <replace me>
+//-- Clan Assistant --//
+TOKEN = <REPLACE_ME>
+PREFIX = c.
+IP = <REPLACE_ME>
+MCSNAME = <REPLACE_ME>
 
 //-Twitch
-TWITCH_CHANNELS = <replace me>
-DISCORD_ANNOUNCE_CHANNEL = <replace me>
-TWITCH_CLIENT_ID = <replace me>
-TWITCH_OAUTH_TOKEN = <replace me>
-TWITCH_USE_BOXART = false
+TWITCH_CHANNELS = <REPLACE_ME>, <REPLACE_ME_2>
+DISCORD_ANNOUNCE_CHANNEL = <REPLACE_ME>
+TWITCH_CLIENT_ID = <REPLACE_ME>
+TWITCH_CLIENT_SECRET = <REPLACE_ME>
 ```
 Configuration options explained:
 
@@ -105,11 +101,14 @@ Configuration options explained:
 |`TWITCH_CHANNELS`|☑|Comma-separated list of all channels you want to monitor and send live notifications for.|
 |`DISCORD_ANNOUNCE_CHANNEL`|☑|Channel name to post stream announcements in. Make sure the bot has permissions to post here.|
 |`TWITCH_CLIENT_ID`|☑|Client ID for your Twitch app, via developer portal.|
-|`TWITCH_OAUTH_TOKEN`|☑|OAuth token that grants access to your Twitch app, via `id.twitch.tv` as explained above.|
+|`TWITCH_CLIENT_SECRET`|☑|Client Secret of your Twitch app, via developer portal.|
 | |config.json| |
 |`discord_mentions`| |This maps channel names to the Discord @ you want to send, such as a role or `everyone`. If a channel is missing here, no @ is used. Note: once the message is updated, the @ is always removed to prevent spamming users with notifications.|
 |`twitch_check_interval_ms`| |How often to poll the Twitch API and send or update live embeds.|
 |`twitch_use_boxart`| |If true, use alternate Live Embed style that includes game boxart as a thumbnail image if available.|
+|`profilenewjoin`| |Controlled by command! Turn ON/OFF if user profile is created on join.|
+|`profilenewcommand`| |Controlled by command! Turn ON/OFF command to create user profile.|
+|`lang`| |Set's the language the bot will "speak" in the chat|
 
 ### Starting RoyalBot
 

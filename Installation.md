@@ -40,8 +40,8 @@ Follow [this guide](https://github.com/reactiflux/discord-irc/wiki/Creating-a-di
 To connect to the Twitch API, you will need to register a new application in the [Twitch Developers Console](https://dev.twitch.tv/console/apps).
 
 Click on 'Register Your Application' and give it a name,
-For the OAuth Redirect URLs, use 'http://localhost',
-and select a Category (I recommand to use 'other', 'Chat Bot' or 'Application Integration'),
+For the OAuth Redirect URLs, use `http://localhost`,
+and select a Category (I recommand to use `other`, `Chat Bot` or `Application Integration`),
 Confirm that you arn't a Robot and click 'Create'.
 
 You will need to grab the Application Client ID from there and place it in `TWITCH_CLIENT_ID` in .env).
@@ -55,8 +55,8 @@ To begin the authorization flow, you'll need to complete the authorization promp
 https://id.twitch.tv/oauth2/authorize?client_id=<YOUR_CLIENT_ID_HERE>&response_type=token&redirect_uri=http://localhost
 ```
 
-Replace '<YOUR_CLIENT_ID_HERE>' with your Application Client ID and hit enter,
-You will be redirected and asked to 'autorize' on which you will need to click.
+Replace `<YOUR_CLIENT_ID_HERE>` with your Application Client ID and hit enter,
+You will be redirected and asked to `authorize` on which you will need to click.
 
 You can grab the `access_token` from the redirect URL in your browser, and store it as `TWITCH_OAUTH_TOKEN` in .env . 
 

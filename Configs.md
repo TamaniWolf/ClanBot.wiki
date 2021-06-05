@@ -2,10 +2,10 @@
 ClanBot currently has 7 config files.
 
 In the Main directory:
-`.env` with all "one time" setup settings.
+<br>`.env` with all "one time" setup settings.
 
 In ./config directory:
-`config.json` the main config with settings that will change over time.
+<br>`config.json` the main config with settings that will change over time.
 <br>`onoff.json` settings to turn stuff on or off.
 <br>`channels.json` channels to use.
 <br>`roles.json` roles to use.

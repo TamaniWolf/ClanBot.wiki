@@ -9,4 +9,5 @@
 **[Economy](Economy)**
 #### Admin
 **[Config](Config)**<br>
+**[Languages](Languages)**<br>
 **[Controls](Info-Admin)**<br>

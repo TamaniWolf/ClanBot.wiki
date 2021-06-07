@@ -14,14 +14,3 @@
 |slap| | |Slap the bitch. Haha!|☑|
 | |@\<usernames\>| |Tag one or multiple users to slap|☑|
 |mcserver| | |Get's the startus of on Minecraft Server| |
-|addprofile| | |Add's the database profile your the executing user.| |
-|balance| | |Check how much is on you.| |
-|gamble| | |Gamble what you have on you.| |
-| |\<amont\>| |Type in the amont you want to gamble| |
-|jobs| | |Get a Job!| |
-| |list| |list of jobs you can take| |
-| |leave| |leave a job| |
-| |hunter| |Hunting| |
-| |fischer| |Fisching| |
-| |assassine| |Kill| |
-|work| | |Work!| |

@@ -83,7 +83,7 @@ To configure ClanBot, use the included `config.json` and `.env` and enter or cus
   }
 }
 ```    
-```json
+```
 //For Settings in .env use (process.env.) and (config.) in Config.json
 //-- Clan Assistant --//
 TOKEN = <REPLACE_ME>

@@ -6,12 +6,11 @@ This bot is built on Node.js. If you do not yet have Node installed, download an
 
 https://nodejs.org/en/download/
 
-**I recommend Node v14+.**
+**I recommend Node v16+.**
 
 ### Installation
 
-To set up Clanbot, download the latest repository ZIP and unzip it
-    
+To set up Clanbot, download the latest repository ZIP and unzip it.
 Once unzipped, enter the directory and install the dependencies:
 
     cd ClanBot
@@ -34,12 +33,10 @@ You will need:
 `TWITCH_CLIENT_ID`
 `TWITCH_CLIENT_SECRET`
 `TWITCH_OAUTH_TOKEN`
-
-Note that you will need to set up some external applications: 
+Note that you will need to set up some external applications:
 
 #### Discord bot application
 Your Discord bot needs to be registered as an application, and you will need a bot token  (`DISCORD_BOT_TOKEN` in .env).
-
 Follow [this guide](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token) for more information.
 
 #### Twitch application
@@ -49,7 +46,6 @@ Click on 'Register Your Application' and give it a name,
 For the OAuth Redirect URLs, use `http://localhost`,
 and select a Category (I recommand to use `other`, `Chat Bot` or `Application Integration`),
 Confirm that you arn't a Robot and click 'Create'.
-
 You will need to grab the Application Client ID from there and put it to `TWITCH_CLIENT_ID` in .env).
 
 #### Twitch OAuth token
@@ -66,7 +62,7 @@ You will be redirected and asked to `authorize` on which you will need to click.
 
 You can grab the `access_token=<YOUR_ACCESS_TOKEN>=&token_type=bearer` from the redirect URL in your browser, and store it as `TWITCH_OAUTH_TOKEN` in .env .
 
-You will also need the `client_secret`. You will find it at the Twitch developer console, in the Application where you need to generate one by clicking on `New Secret`.
+You will also need the `client_secret`. Those you find at the Twitch developer console, in the Application where you need to generate one by clicking on `New Secret`.
 
 ### Configuration
  
@@ -75,12 +71,11 @@ To configure ClanBot, use the included `config.json` and `.env` and enter or cus
 ```json
 {
   "twitch_channels": "<REPLACE_ME>, <REPLACE_ME_2>",
-  "twitch_check_interval_ms": 60000,
-  "twitch_use_boxart": false,
-  "set": {
-    "profilenewjoin": false,
-    "profilenewcommand": false
-  }
+  "discord_mentions": {
+    "<REPLACE_ME>": "<ROLE_Name>",
+    "<REPLACE_ME_2>": "<ROLE_Name:2>"
+  },
+  "twitch_check_interval_ms": 60000
 }
 ```    
 ```
@@ -88,35 +83,28 @@ To configure ClanBot, use the included `config.json` and `.env` and enter or cus
 //-- Clan Assistant --//
 TOKEN = <REPLACE_ME>
 PREFIX = c.
-IP = <REPLACE_ME>
-MCSNAME = <REPLACE_ME>
+CLIENTID = <REPLACE_ME>
+GUILDID = <REPLACE_ME>
 
 //-Twitch
-TWITCH_CHANNELS = <REPLACE_ME>, <REPLACE_ME_2>
 DISCORD_ANNOUNCE_CHANNEL = <REPLACE_ME>
 TWITCH_CLIENT_ID = <REPLACE_ME>
 TWITCH_CLIENT_SECRET = <REPLACE_ME>
 ```
 Configuration options explained:
-
+`.env`
 |Key|Required?|Description|
 |---|---------|-----------|
-| |.env| |
 |`TOKEN`|☑|Your bot token, via Discord developer portal.|
 |`PREFIX`|☑|Your bot prefix, to execute commands.|
-|`IP`|☑|The IP of your or another Minecraft server.|
-|`MCSNAME`|☑|Namne of the Minecraft server.|
-|`TWITCH_CHANNELS`|☑|Comma-separated list of all channels you want to monitor and send live notifications for.|
 |`DISCORD_ANNOUNCE_CHANNEL`|☑|Channel name to post stream announcements in. Make sure the bot has permissions to post here.|
 |`TWITCH_CLIENT_ID`|☑|Client ID for your Twitch app, via developer portal.|
 |`TWITCH_CLIENT_SECRET`|☑|Client Secret of your Twitch app, via developer portal.|
-| |config.json| |
+`config.json`
+|Key|Required?|Description|
+|---|---------|-----------|
 |`discord_mentions`| |This maps channel names to the Discord @ you want to send, such as a role or `everyone`. If a channel is missing here, no @ is used. Note: once the message is updated, the @ is always removed to prevent spamming users with notifications.|
 |`twitch_check_interval_ms`| |How often to poll the Twitch API and send or update live embeds.|
-|`twitch_use_boxart`| |If true, use alternate Live Embed style that includes game boxart as a thumbnail image if available.|
-|`profilenewjoin`| |Controlled by command! Turn ON/OFF if user profile is created on join.|
-|`profilenewcommand`| |Controlled by command! Turn ON/OFF command to create user profile.|
-|`lang`| |Set's the language the bot will "speak" in the chat|
 
 ### Starting ClanBot
 

@@ -37,7 +37,7 @@ Note that you will need to set up some external applications:
 
 #### Discord bot application
 Your Discord bot needs to be registered as an application, and you will need a bot token  (`DISCORD_BOT_TOKEN` in .env).
-Follow [this guide](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token) for more information.
+</br>Follow [this guide](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token) for more information.
 
 #### Twitch application
 To connect to the Twitch API, you will need to register a new application in the [Twitch Developers Console](https://dev.twitch.tv/console/apps).
@@ -73,7 +73,7 @@ To configure ClanBot, use the included `config.json` and `.env` and enter or cus
   "twitch_channels": "<REPLACE_ME>, <REPLACE_ME_2>",
   "discord_mentions": {
     "<REPLACE_ME>": "<ROLE_Name>",
-    "<REPLACE_ME_2>": "<ROLE_Name:2>"
+    "<REPLACE_ME_2>": "<ROLE_Name_2>"
   },
   "twitch_check_interval_ms": 60000
 }
@@ -100,6 +100,7 @@ Configuration options explained:
 |`DISCORD_ANNOUNCE_CHANNEL`|☑|Channel name to post stream announcements in. Make sure the bot has permissions to post here.|
 |`TWITCH_CLIENT_ID`|☑|Client ID for your Twitch app, via developer portal.|
 |`TWITCH_CLIENT_SECRET`|☑|Client Secret of your Twitch app, via developer portal.|
+
 `config.json`
 |Key|Required?|Description|
 |---|---------|-----------|

@@ -36,8 +36,8 @@ You will need:
 Note that you will need to set up some external applications:
 
 #### Discord bot application
-Your Discord bot needs to be registered as an application, and you will need a bot token  (`DISCORD_BOT_TOKEN` in .env).
-</br>Follow [this guide](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token) for more information.
+Your Discord bot needs to be registered as an application, and you will need a bot token  (`DISCORD_BOT_TOKEN` in .env).     
+Follow [this guide](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token) for more information.
 
 #### Twitch application
 To connect to the Twitch API, you will need to register a new application in the [Twitch Developers Console](https://dev.twitch.tv/console/apps).
@@ -92,7 +92,8 @@ TWITCH_CLIENT_ID = <REPLACE_ME>
 TWITCH_CLIENT_SECRET = <REPLACE_ME>
 ```
 Configuration options explained:
-`.env`
+
+.env
 |Key|Required?|Description|
 |---|---------|-----------|
 |`TOKEN`|☑|Your bot token, via Discord developer portal.|
@@ -101,7 +102,7 @@ Configuration options explained:
 |`TWITCH_CLIENT_ID`|☑|Client ID for your Twitch app, via developer portal.|
 |`TWITCH_CLIENT_SECRET`|☑|Client Secret of your Twitch app, via developer portal.|
 
-`config.json`
+config.json
 |Key|Required?|Description|
 |---|---------|-----------|
 |`discord_mentions`| |This maps channel names to the Discord @ you want to send, such as a role or `everyone`. If a channel is missing here, no @ is used. Note: once the message is updated, the @ is always removed to prevent spamming users with notifications.|

@@ -2,8 +2,5 @@
 
 **[Home](Home)**<br>
 **[Installation](Installation)**<br>
-## Commands
-#### User
-**[Normal & Fun](Normal-and-Fun)**<br>
-#### Admin
+**[Commands](Commands)**<br>
 **[Config](Config)**<br>

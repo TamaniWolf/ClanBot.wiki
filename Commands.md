@@ -1,3 +1,4 @@
+### Admin
 |Command|Arg0|Arg1|Description|NSFW version|
 |---|---|---|-------------|---|
 |help| | |Is Displaying a list of commands in the chat.| |
@@ -14,3 +15,4 @@
 |slap| | |Slap the bitch. Haha!|☑|
 | |@\<usernames\>| |Tag one or multiple users to slap|☑|
 |mcserver| | |Get's the startus of on Minecraft Server| |
+### Member

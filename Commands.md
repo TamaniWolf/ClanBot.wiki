@@ -22,10 +22,10 @@ info - Commands relating to info.
 channels - Commands relating to info.
   ⤷ help   - Displays this help text.
   ⤷ list   - A list of set Channels.
-  ⤷ set    - Set a Channel with ChannelID as 'Admin', 'Log', 'Birthday',
-             'Birthday Announcement', 'Nsfw', 'Reaction' or 'User' Channel.
-  ⤷ remove - Remove a Channel with ChannelID from 'Admin', 'Log', 'Birthday',
-             'Birthday Announcement', 'Nsfw', 'Reaction' or 'User' Channels.
+  ⤷ set    - Set's the Channel as Admin, Log, Birthday,
+             Birthday Announcement, NSFW, Reaction or User Channel.
+  ⤷ remove - Removes the Channel from Admin, Log, Birthday',
+             Birthday Announcement, NSFW, Reaction or User Channels.
 ```
 ##### Edit Config
 ```
@@ -49,22 +49,22 @@ language - Commands relating to language.
 ##### Edit Reaction
 ```
 reaction - Commands relating to reaction.
-  ⤷ help - Displays this help text.
-  ⤷ list - A list of set Reactions.
-  ⤷ set  - 
-  ⤷ 
-  ⤷ 
-  ⤷ 
+  ⤷ help             - Displays this help text.
+  ⤷ list             - A list of set Reactions.
+  ⤷ set role         - Set's a Reaction Role.
+  ⤷ set reactoions   - Adds a Reaction to a Message.
+  ⤷ edit             - Edits a Reaction Role.
+  ⤷ remove role      - Removes a Reaction Role.
+  ⤷ remove name      - Removes a Reaction or Reaction Role by Name.
+  ⤷ remove reactions - Removes a Reaction.
 ```
 ##### Edit Roles
 ```
 roles - Commands relating to roles.
-  ⤷ help - Displays this help text.
-  ⤷ list - A list of set Roles.
-  ⤷ 
-  ⤷ 
-  ⤷ 
-  ⤷ 
+  ⤷ help   - Displays this help text.
+  ⤷ list   - A list of set Roles.
+  ⤷ set    - Set's the Roles as Admin, Member or NSFW Roles.
+  ⤷ remove - Removes the Roles from Admin, Member or NSFW Roles.
 ```
 
 
@@ -79,21 +79,25 @@ help - A helping list of the available member commands.
 birthday - Commands relating to birthdays.
   ⤷ help         - Displays this help text.
   ⤷ next         - Get a list of users who recently had or will have a birthday.
-  ⤷ set date     - Sets or updates your birthday.
-  ⤷ set announce - Sets whenever your birthday will be announced or not.
+  ⤷ set date     - Set's or updates your birthday.
+  ⤷ set announce - Set's whenever your birthday will be announced or not.
   ⤷ remove       - Removes your birthday information from this bot.
   ⤷ get          - Gets a user's birthday.
 ```
 ##### Fun commands
 ```
-blush - .
-grouphug - .
-growl - .
-hug - .
-hydrate - .
-slap - .
+blush    - Tell you or someone else was made Blush.
+grouphug - Grouphug all.
+growl    - Just Growl or at someone you mentioned.
+hug      - Hug other users by mention them.
+hydrate  - Tell everyone or just one mentioned to remember to hydrate.
+slap     - Slap yourself or someone else mentioned.
 ```
 ##### Convert
 ```
-convert - .
+convert - Commands relating to convert.
+  ⤷ temperature kelvin     - Convert Kelvin to Celsius, Fahrenheit or Rankine.
+  ⤷ temperature celsius    - Convert Celsius to Kelvin, Fahrenheit or Rankine.
+  ⤷ temperature fahrenheit - Convert Kelvin to Kelvin, Celsius or Rankine.
+  ⤷ temperature rankine    - Convert Kelvin to Kelvin, Celsius or Fahrenheit.
 ```

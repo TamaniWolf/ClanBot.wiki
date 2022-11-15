@@ -5,4 +5,3 @@
 **[Commands](Commands)**<br>
 ⤷ **[Admin](Commands#admin)**<br>
 ⤷ **[Member](Commands#member)**<br>
-**[Config](Config)**<br>

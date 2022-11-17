@@ -1,1 +1,1 @@
- [![Discord Server](https://img.shields.io/discord/720746186788831323?color=%237289da&label=discord&logo=discord&style=flat-square)](https://discord.gg/6qcehmM) [Twitter](https://twitter.com/RealTweetWolf) | [Mastodon](https://mastodon.social/@tamaniwolf) 
+ [![Discord Server](https://img.shields.io/discord/720746186788831323?color=%237289da&label=discord&logo=discord&style=flat-square)](https://discord.gg/6qcehmM) # [Twitter](https://twitter.com/RealTweetWolf) | # [Mastodon](https://mastodon.social/@tamaniwolf) 

@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ Commands
+***
 ## Table of Content
 - [Admin](Commands#admin)<br>
   - [Admin Help](commands#admin-help)<br>
@@ -14,7 +16,7 @@
   - [Fun Commands](commands#fun-commands)<br>
   - [Convert](commands#convert)<br>
 ***
-### Admin
+## Admin
 ##### Admin Help
 ```
 adminhelp - A helping list of the available admin commands.
@@ -85,7 +87,7 @@ roles - Commands relating to roles.
 
 
 ****
-### Member
+## Member
 ##### Help
 ```
 help - A helping list of the available member commands.

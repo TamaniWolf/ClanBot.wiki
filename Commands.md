@@ -1,5 +1,4 @@
 > [Wiki](Home) ▸ Commands
-***
 ## Table of Content
 - [Admin](Commands#admin)<br>
   - [Admin Help](commands#admin-help)<br>

@@ -1,6 +1,6 @@
 # Eternal Clan Bot
 
 - [Home](Home)<br>
-- [Installation](Installation)<br>
-- [Starting the Bot](Installation#starting-clanbot)<br>
+- [Installation](installation-and-setup)<br>
+- [Starting the Bot](installation-and-setup#starting-clanbot)<br>
 - [Commands](Commands)<br>

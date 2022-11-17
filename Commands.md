@@ -113,8 +113,8 @@ slap     - Slap yourself or someone else mentioned.
 ##### Convert
 ```
 convert - Commands relating to convert.
-  ⤷ temperature kelvin     - Convert Kelvin to Celsius, Fahrenheit or Rankine.
-  ⤷ temperature celsius    - Convert Celsius to Kelvin, Fahrenheit or Rankine.
-  ⤷ temperature fahrenheit - Convert Kelvin to Kelvin, Celsius or Rankine.
-  ⤷ temperature rankine    - Convert Kelvin to Kelvin, Celsius or Fahrenheit.
+  ⤷ temperature kelvin     - Convert Kelvin to Celsius, Fahrenheit, Rankine.
+  ⤷ temperature celsius    - Convert Celsius to Kelvin, Fahrenheit, Rankine.
+  ⤷ temperature fahrenheit - Convert Kelvin to Kelvin, Celsius, Rankine.
+  ⤷ temperature rankine    - Convert Kelvin to Kelvin, Celsius, Fahrenheit.
 ```

@@ -2,6 +2,7 @@
 
 - **[Home](Home)**<br>
 - **[Installation](Installation)**<br>
+- **[Starting the Bot](Installation#starting-clanbot)**<br>
 ### **[Commands](Commands)**<br>
 - **[Admin](Commands#admin)**<br>
   - **[Admin Help](commands#admin-help)**<br>

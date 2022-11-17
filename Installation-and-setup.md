@@ -1,5 +1,11 @@
-## Installation and setup
-
+> [Wiki](Home) ▸ Installation and setup
+## Table of Content
+- []()<br>
+- []()<br>
+- []()<br>
+- []()<br>
+- []()<br>
+***
 ### Prerequisites
 
 This bot is built on Node.js. If you do not yet have Node installed, download and install the latest LTS version from the official website for your platform:

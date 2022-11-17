@@ -1,4 +1,4 @@
-# Table of Content
+## Table of Content
 - [Admin](Commands#admin)<br>
   - [Admin Help](commands#admin-help)<br>
   - [Ping](commands#ping)<br>

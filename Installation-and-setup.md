@@ -1,14 +1,14 @@
 > [Wiki](Home) ▸ Installation and setup
 ## Table of Content
-- [Prerequisites](prerequisites)<br>
-- [Installation](installation)<br>
-- [Getting required tokens](getting-required-tokens)<br>
-- [Discord bot application](discord-bot-application)<br>
-- [Twitch application](twitch-application)<br>
-- [Twitch OAuth token](twitch-oauth-token)<br>
-- [Configuration](configuration)<br>
-- [Starting ClanBot](starting-clanbot)<br>
-- [Inviting ClanBot](inviting-clanbot)<br>
+- [Prerequisites](./prerequisites)<br>
+- [Installation](./installation)<br>
+- [Getting required tokens](./getting-required-tokens)<br>
+- [Discord bot application](./discord-bot-application)<br>
+- [Twitch application](./twitch-application)<br>
+- [Twitch OAuth token](./twitch-oauth-token)<br>
+- [Configuration](./configuration)<br>
+- [Starting ClanBot](./starting-clanbot)<br>
+- [Inviting ClanBot](./inviting-clanbot)<br>
 ***
 ### Prerequisites
 

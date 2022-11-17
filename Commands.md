@@ -84,8 +84,6 @@ roles - Commands relating to roles.
   ⤷ remove - Removes the Roles from Admin, Member or NSFW Roles.
 ```
 
-
-****
 ## Member
 ##### Help
 ```

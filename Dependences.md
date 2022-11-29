@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ Dependences
 ## Table of Content
-- [Admin](Dependences#admin)<br>
+- [Dependences](Dependences#Dependences)<br>
 ***
 ## Dependences
 All Dependences required by this bot can be installed by npm and pnpm

@@ -16,15 +16,15 @@
   - [Convert](commands#convert)<br>
 ***
 ## Admin
-##### Admin Help
+#### Admin Help
 ```
 adminhelp - A helping list of the available admin commands.
 ```
-##### Ping
+#### Ping
 ```
 ping - Checks if the bot is online and responsive.
 ```
-##### Info
+#### Info
 ```
 info - Commands relating to info.
   ⤷ help    - Displays this help text.
@@ -34,7 +34,7 @@ info - Commands relating to info.
   ⤷ channel - Displays info's on this and other Channel.
   ⤷ message - Displays info's on this and other Message.
 ```
-##### Edit Channels
+#### Edit Channels
 ```
 channels - Commands relating to info.
   ⤷ help   - Displays this help text.
@@ -44,7 +44,7 @@ channels - Commands relating to info.
   ⤷ remove - Removes the Channel from Admin, Log, Birthday',
              Birthday Announcement, NSFW, Reaction or User Channels.
 ```
-##### Edit Config
+#### Edit Config
 ```
 config - Commands relating to config.
   ⤷ help           - Displays this help text.
@@ -56,14 +56,14 @@ config - Commands relating to config.
   ⤷ reaction       - Set's the word and emoji reactions 'ON' or 'OFF'.
   ⤷ twitch         - Set's the twitch handler and functions 'ON' or 'OFF'.
 ```
-##### Edit Language
+#### Edit Language
 ```
 language - Commands relating to language.
   ⤷ help - Displays this help text.
   ⤷ list - A list of set Languages.
   ⤷ set  - Set's a supported language for text output.
 ```
-##### Edit Reaction
+#### Edit Reaction
 ```
 reaction - Commands relating to reaction.
   ⤷ help             - Displays this help text.
@@ -75,7 +75,7 @@ reaction - Commands relating to reaction.
   ⤷ remove name      - Removes a Reaction or Reaction Role by Name.
   ⤷ remove reactions - Removes a Reaction.
 ```
-##### Edit Roles
+#### Edit Roles
 ```
 roles - Commands relating to roles.
   ⤷ help   - Displays this help text.
@@ -85,11 +85,11 @@ roles - Commands relating to roles.
 ```
 
 ## Member
-##### Help
+#### Help
 ```
 help - A helping list of the available member commands.
 ```
-##### Birthday
+#### Birthday
 ```
 birthday - Commands relating to birthdays.
   ⤷ help         - Displays this help text.
@@ -99,7 +99,7 @@ birthday - Commands relating to birthdays.
   ⤷ remove       - Removes your birthday information from this bot.
   ⤷ get          - Gets a user's birthday.
 ```
-##### Fun commands
+#### Fun commands
 ```
 blush    - Tell you or someone else was made Blush.
 grouphug - Grouphug all.
@@ -110,7 +110,7 @@ slap     - Slap yourself or someone else mentioned.
 ```
 Here are some commands those are just for some fun and distraction from boredom and stress... mostly.
 
-##### Convert
+#### Convert
 ```
 convert - Commands relating to convert.
   ⤷ length      - Convert one length unit to another length unit.

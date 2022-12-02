@@ -14,6 +14,12 @@
   - [Birthday](commands#birthday)<br>
   - [Fun Commands](commands#fun-commands)<br>
   - [Convert](commands#convert)<br>
+    - [Length](commands#length)<br>
+    - [Temperature](commands#temperature)<br>
+    - [Area](commands#area)<br>
+    - [Volume](commands#volume)<br>
+    - [Weight](commands#weight)<br>
+    - [Time](commands#time)<br>
 ***
 ## Admin
 ##### Admin Help
@@ -111,8 +117,21 @@ slap     - Slap yourself or someone else mentioned.
 ##### Convert
 ```
 convert - Commands relating to convert.
-  ⤷ temperature kelvin     - Convert Kelvin to Celsius, Fahrenheit, Rankine.
-  ⤷ temperature celsius    - Convert Celsius to Kelvin, Fahrenheit, Rankine.
-  ⤷ temperature fahrenheit - Convert Kelvin to Kelvin, Celsius, Rankine.
-  ⤷ temperature rankine    - Convert Kelvin to Kelvin, Celsius, Fahrenheit.
+  ⤷ length      - Convert one length unit to another length unit.
+  ⤷ temperature - Convert one temperature unit to another temperature unit.
+  ⤷ area        - Convert one area unit to another area unit.
+  ⤷ volume      - Convert one volume unit to another volume unit.
+  ⤷ weight      - Convert one weight unit to another weight unit.
+  ⤷ time        - Convert one time unit to another time unit.
 ```
+###### Length
+
+###### Temperature
+
+###### Area
+
+###### Volume
+
+###### Weight
+
+###### Time

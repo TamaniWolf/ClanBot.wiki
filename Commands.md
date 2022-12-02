@@ -119,6 +119,7 @@ convert - Commands relating to convert.
   ⤷ volume      - Convert one volume unit to another volume unit.
   ⤷ weight      - Convert one weight unit to another weight unit.
   ⤷ time        - Convert one time unit to another time unit.
+  ⤷ number      - convert Short and Long Scale with another.
 ```
 Working in an international environment on Discord is always fun but also faces to be difficult. Converting the units the other Country's are using is one of this difficulty's we will face. We can not know all converting formulas out of our heats to know what 10 Liter is in Gallons, 2.5 Mile in Kilometer or 46 °Fahrenheit in Celsius. There fore this command can help us.
 

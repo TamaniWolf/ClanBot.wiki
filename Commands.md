@@ -14,12 +14,6 @@
   - [Birthday](commands#birthday)<br>
   - [Fun Commands](commands#fun-commands)<br>
   - [Convert](commands#convert)<br>
-    - [Length](commands#length)<br>
-    - [Temperature](commands#temperature)<br>
-    - [Area](commands#area)<br>
-    - [Volume](commands#volume)<br>
-    - [Weight](commands#weight)<br>
-    - [Time](commands#time)<br>
 ***
 ## Admin
 ##### Admin Help

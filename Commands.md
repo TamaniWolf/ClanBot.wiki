@@ -129,12 +129,15 @@ You can convert from and in to the Metric System, the Imperial System (US) and U
 
 A list of Units you can choose from.<br>
 ```
-Length      - Meter, Kilometer, Centimeter, Millimeter, Light Years, Inches, Feet, Yards, Miles, Nautical Miles
+Length      - Meter, Kilometer, Centimeter, Millimeter, Light Years, Inches, Feet, Yards, Miles,
+              Nautical Miles
 Temperature - Kelvin, Celsius, Fahrenheit, Rankine
-Area        - Square Meter, Square Kilometer, Square Centimeter, Square Millimeter, Square Inches, Square Foots, Square Yards, Square Miles,
-              Acres, Hectares
-Volume      - Liter, Milliliter, Pints, Cups, Tablespoons, Teaspoons, Gallons, Barrels, Fluid Ounces, Cubic Meters, Cubic Kilometers,
-              Cubic Centimeters, Cubic Millimeters, Cubic Inches, Cubic Foots, Cubic Yards, Cubic Miles
-Weight      - Grams, Kilograms, Milligrams, Metric Tons, Imperial Tons, Pound/lbs, Kilo-pounds, Ounces, Quarters, Grains
+Area        - Square Meter, Square Kilometer, Square Centimeter, Square Millimeter, Square Inches,
+              Square Foots, Square Yards, Square Miles, Acres, Hectares
+Volume      - Liter, Milliliter, Pints, Cups, Tablespoons, Teaspoons, Gallons, Barrels, Fluid Ounces,
+              Cubic Meters, Cubic Kilometers, Cubic Centimeters, Cubic Millimeters, Cubic Inches,
+              Cubic Foots, Cubic Yards, Cubic Miles
+Weight      - Grams, Kilograms, Milligrams, Metric Tons, Imperial Tons, Pound/lbs, Kilo-pounds, Ounces,
+              Quarters, Grains
 Time        - Minutes, Hours, Seconds, Milliseconds, Days, Months, Weeks, Years, Decades, Century's
 ```

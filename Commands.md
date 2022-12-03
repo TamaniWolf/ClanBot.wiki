@@ -20,10 +20,12 @@
 ```
 adminhelp - A helping list of the available admin commands.
 ```
+***
 #### Ping
 ```
 ping - Checks if the bot is online and responsive.
 ```
+***
 #### Info
 ```
 info - Commands relating to info.
@@ -34,6 +36,15 @@ info - Commands relating to info.
   ⤷ channel - Displays info's on this and other Channel.
   ⤷ message - Displays info's on this and other Message.
 ```
+
+Here is something for data friends, the info command.<br>
+currently only 'member', 'channel' and 'message' have options to be used.<br>
+
+Member: You can check for info's on about your self or with 'member' on others.<br>
+Channel: Checks on info's about the current channel or with 'channel' on other channels.<br>
+Message: checks on info's about the message just send (the command) or with 'message' and the message id on other messages.<br>
+
+***
 #### Edit Channels
 ```
 channels - Commands relating to info.
@@ -44,6 +55,13 @@ channels - Commands relating to info.
   ⤷ remove - Removes the Channel from Admin, Log, Birthday',
              Birthday Announcement, NSFW, Reaction or User Channels.
 ```
+
+Channels... an hate-love in itself, but we need them not only to chat but also to let the bot know where to put what. There are 7 groups/lists we can put channels in. Admin, Log, Birthday, Birthday Announcement, NSFW, Reaction and User. Admin is for all around admin stuff like admin commands, Log is for where to output the server logs, Birthday is for the birthday commands and Birthday Announcement is.. well for those announcements, NSFW is for nsfw, Reaction is for reactions and those roles and User... is just there.<br>
+
+Setting a Channel to one of this lists is simply 'channels set' and selecting the list you want the channel to be added to in 'options' and lastly the select the channel you want to set in 'channel'.<br>
+Removing is the same just with 'channels remove'.
+
+***
 #### Edit Config
 ```
 config - Commands relating to config.
@@ -56,6 +74,20 @@ config - Commands relating to config.
   ⤷ reaction       - Set's the word and emoji reactions 'ON' or 'OFF'.
   ⤷ twitch         - Set's the twitch handler and functions 'ON' or 'OFF'.
 ```
+
+Those are the config settings for turning stuff on or off. You can decide what commands, settings and/or functions should be used or not.<br>
+
+```
+command admin  - Channels, Config, Language, Reaction, Roles, Info, Patchnotes, Reload, Restart, Shutdown, 
+                 Ban, Kick, Mute, Unmute, Adminhelp, Clear, Ping
+command member - Convert, Birthday, Blush, Grouphug, Growl, Hug, Hydrate, Slap, Help
+database       - CreateDatabase, Birthdays
+logs           - BotAction, CommandAction
+reaction       - Reactions, Words, Words_meep, Words_haha, Words_easteregg, Words_gay, Words_slap
+twitch         - Twitch, Setup, Request, 
+```
+
+***
 #### Edit Language
 ```
 language - Commands relating to language.
@@ -63,18 +95,34 @@ language - Commands relating to language.
   ⤷ list - A list of set Languages.
   ⤷ set  - Set's a supported language for text output.
 ```
+> **Note**: Language's are currently only partially supported.
+
+***
 #### Edit Reaction
 ```
 reaction - Commands relating to reaction.
   ⤷ help             - Displays this help text.
   ⤷ list             - A list of set Reactions.
   ⤷ set role         - Set's a Reaction Role.
-  ⤷ set reactoions   - Adds a Reaction to a Message.
+  ⤷ set reactions    - Adds a Reaction to a Message.
   ⤷ edit             - Edits a Reaction Role.
   ⤷ remove role      - Removes a Reaction Role.
   ⤷ remove name      - Removes a Reaction or Reaction Role by Name.
   ⤷ remove reactions - Removes a Reaction.
 ```
+> **Note**: The reaction command and/or the reaction function itself may malfunction at times and is not recommended to be used as of right now.
+
+Ah yes, reactions, if for assigning a role, a poll or for fun it is an useful tool.<br>
+To let the bot react to a message you will use 'reaction set reaction'. In the field 'channel' you select the channel you want the reaction to be in, in 'message' you put in the id of the message to react to, the field 'emoji' is for the emoji to be used as an reaction.
+
+For the reaction role you will do the same as for the reaction but with 'reaction set role' and adding 'role', where you select the role to be assigned, and 'name', where you give the reaction role a name to make it easier to find it in some cases.
+
+Removing reactions and reaction roles are just as easy as adding them. Removing by role is as simple as that 'reaction remove role' and select in 'role' the role, removing by name is the same but with 'reaction remove name' and 'name'.<br>
+Removing an reaction is is a bit different but not hard. it is identical to adding one, 'reaction remove reactions' select the channel in 'channel', put in the message id in 'message' and get the emoji of the reaction in 'emoji'.
+
+The edit command is right now not functioning.
+
+***
 #### Edit Roles
 ```
 roles - Commands relating to roles.
@@ -84,11 +132,20 @@ roles - Commands relating to roles.
   ⤷ remove - Removes the Roles from Admin, Member or NSFW Roles.
 ```
 
+This command is here to help the bot to understand who can do what. The lists are currently divided in 4 groups 'Admin', 'Member', 'NSFW' and 'Mute'. There are not only organizational differences to this 4 lists but also use. Admin can use admin commands, NSFW has in some commands differentiating texts in nsfw channels. Member and Mute are right now just there.<br>
+
+To set an Role as one of the three choices you use 'roles set'. In 'options' you can select from the 4 lists one you want to assign a role to. In 'role' you can select the role you want to add to the selected list. You can also edit the role with the set command.
+
+Removing a role from a list works identical to adding a role to a list. Select the list in 'options' and select the role you want to remove.<br>
+If the Role got removed from the server you can also run an 'roles check' to the the ID and remove it by the id with 'roles remove id' and Select the list in 'options' and enter the id in the 'id' field.
+
+***
 ## Member
 #### Help
 ```
-help - A helping list of the available member commands.
+help - A helping list of the available member commands and infos.
 ```
+***
 #### Birthday
 ```
 birthday - Commands relating to birthdays.
@@ -96,9 +153,20 @@ birthday - Commands relating to birthdays.
   ⤷ next         - Get a list of users who recently had or will have a birthday.
   ⤷ set date     - Set's or updates your birthday.
   ⤷ set announce - Set's whenever your birthday will be announced or not.
+  ⤷ set timezone - Set's the timezone your want to use.
   ⤷ remove       - Removes your birthday information from this bot.
   ⤷ get          - Gets a user's birthday.
 ```
+
+Setting the date of your own birthday to let others know when you have is strait forward. In `date` you will need to set the date in the format: The first three letters of the Month `Jan` a binding line `-` and the Day in numbers with an leading Zero `01`, written out it will look like this `Jan-01`.<br>
+For `timezone` we use **[IANA/Olson timezone Database](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)** (Thank you Luxon :3 ) search for the timezone you want to use and copy-past it in to the field.
+
+You can also decide if you want your birthday to be announced by setting it to 'Yes' or 'No' and also if you want to change your timezone.<br>
+Removing your birthday from the database is also an option. Admins can also remove birthdays from other members.<br>
+
+Using the command 'birthday get' will get you the birthday of the member you selected or your own if not.
+
+***
 #### Fun commands
 ```
 blush    - Tell you or someone else was made Blush.
@@ -108,8 +176,7 @@ hug      - Hug other users by mention them.
 hydrate  - Tell everyone or just one mentioned to remember to hydrate.
 slap     - Slap yourself or someone else mentioned.
 ```
-Here are some commands those are just for some fun and distraction from boredom and stress... mostly.
-
+***
 #### Convert
 ```
 convert - Commands relating to convert.
@@ -121,14 +188,15 @@ convert - Commands relating to convert.
   ⤷ time        - Convert one time unit to another time unit.
   ⤷ number      - convert Short and Long Scale with another.
 ```
+
 Working in an international environment on Discord is always fun but also faces to be difficult. Converting the units the other Country's are using is one of this difficulty's we will face. We can not know all converting formulas out of our heats to know what 10 Liter is in Gallons, 2.5 Mile in Kilometer or 46 °Fahrenheit in Celsius. There fore this command can help us.
 
 The input of each unit follows the same scheme `From Unit` `To Unit` `The Number to Convert` with the difference being the choices of units to choose from.
 The maximum value(number) you can enter is `9007199254740991` and `-9007199254740991`.
- * One-hundred Ninety Nine-Billion * Two-hundred Fifty Fore-Million * Seven-hundred Forty-Thousand * Nine-hundred Ninety One
+One-hundred-Ninety-Nine-Billion-Two-hundred-Fifty-Fore-Million-Seven-hundred-Forty-Thousand-Nine-hundred-Ninety-One
 You can convert from and in to the Metric System, the Imperial System (US) and Units that where labeled International.
 
-A list of Units you can choose from.<br>
+A list of Units you can choose from:<br>
 ```
 Length      - Meter, Kilometer, Centimeter, Millimeter, Light Years, Inches, Feet, Yards, Miles,
               Nautical Miles

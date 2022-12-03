@@ -1,4 +1,4 @@
-> [Wiki](Home)  Functions
+> [Wiki](Home) ▸ Functions
 
 ## Table of content
 * Not content found.

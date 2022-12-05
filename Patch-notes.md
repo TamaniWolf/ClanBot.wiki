@@ -20,7 +20,8 @@ Number: 20w51a <br>
 ```
 + Twitch announcements thru Luci it self
 + Luci responds to messages with content "meep" with "Meep!"
-+ Optional: Luci can react to messages with emojis when they contain certain words; both emojis and words adjustable; an emoji can be called up with several words. Reacting permissions are required for this.
++ Optional: Luci can react to messages with emojis when they contain certain words; both emojis and words
+  adjustable; an emoji can be called up with several words. Reacting permissions are required for this.
 - Meep Command, removed
 - Remains of the Counting Command test, removed
 - Announcement bridge with Mee6, removed

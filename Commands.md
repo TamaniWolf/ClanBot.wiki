@@ -40,9 +40,9 @@ info - Commands relating to info.
 Here is something for data friends, the info command.<br>
 currently only 'member', 'channel' and 'message' have options to be used.<br>
 
-Member: You can check for info's on about your self or with 'member' on others.<br>
-Channel: Checks on info's about the current channel or with 'channel' on other channels.<br>
-Message: checks on info's about the message just send (the command) or with 'message' and the message id on other messages.<br>
+Member: You can check for info's about yourself or others.<br>
+Channel: Checks on info's about the current channel or other channels.<br>
+Message: checks on info's about the message just send (the command) or other messages.<br>
 
 ***
 #### Edit Channels
@@ -50,23 +50,20 @@ Message: checks on info's about the message just send (the command) or with 'mes
 channels - Commands relating to info.
   ⤷ help   - Displays this help text.
   ⤷ list   - A list of set Channels.
-  ⤷ set    - Set's the Channel as Admin, Log, Birthday,
-             Birthday Announcement, NSFW, Reaction or User Channel.
-  ⤷ remove - Removes the Channel from Admin, Log, Birthday',
-             Birthday Announcement, NSFW, Reaction or User Channels.
+  ⤷ set    - Set's the Channel in one of Five Category's.
+  ⤷ remove - Removes the Channel from it's Category's.
 ```
 
-Channels... an hate-love in itself, but we need them not only to chat but also to let the bot know where to put what. There are 7 groups/lists we can put channels in. Admin, Log, Birthday, Birthday Announcement, NSFW, Reaction and User. Admin is for all around admin stuff like admin commands, Log is for where to output the server logs, Birthday is for the birthday commands and Birthday Announcement is.. well for those announcements, NSFW is for nsfw, Reaction is for reactions and those roles and User... is just there.<br>
+Channels... a hate-love in itself, but we need them not only to chat but also to let the bot know where to put what. There are Five Category's we can put channels in. Admin, Log, Birthday, Birthday Announcement, Reaction and User. Admin is for everything admin related like admin commands. Log is for the output of the server logs. Birthday is for the birthday commands and Birthday Announcement is for those announcements. Reaction is for reactions and reaction-roles.<br>
 
-Setting a Channel to one of this lists is simply 'channels set' and selecting the list you want the channel to be added to in 'options' and lastly the select the channel you want to set in 'channel'.<br>
-Removing is the same just with 'channels remove'.
+Setting a Channel to one of this Category's is simply using `/channels set` and selecting the list you want the channel to be added to and lastly select the channel you want to set.<br>
+Removing is the same just with `/channels remove`.
 
 ***
 #### Edit Config
 ```
 config - Commands relating to config.
   ⤷ help           - Displays this help text.
-  ⤷ list           - A list of set Configurations.
   ⤷ command admin  - Set's the configs and commands for admins 'ON' or 'OFF'.
   ⤷ command member - Set's the configs and commands for members 'ON' or 'OFF'.
   ⤷ database       - Set's the database functions 'ON' or 'OFF'.
@@ -86,6 +83,25 @@ logs           - BotAction, CommandAction
 reaction       - Reactions, Words, Words_meep, Words_haha, Words_easteregg, Words_gay, Words_slap
 twitch         - Twitch, Setup, Request, 
 ```
+
+***
+#### Edit Logs
+```
+logs - Commands relating to logs.
+  ⤷ help    - Displays this help text.
+  ⤷ channel - Set's Create, Delete, Update for channel 'ON' or 'OFF'.
+  ⤷ emoji   - Set's Create, Delete, Update for emoji 'ON' or 'OFF'.
+  ⤷ message - Set's Delete, Bulk Delete, Update for message 'ON' or 'OFF'.
+  ⤷ roles   - Set's Create, Delete, Update for roles 'ON' or 'OFF'.
+  ⤷ invite  - Set's Create, Delete for invite 'ON' or 'OFF'.
+  ⤷ event   - Set's Create, Delete, Update, User Add, User Remove for event 'ON' or 'OFF'.
+  ⤷ member  - Set's Add, Remove, Update for member 'ON' or 'OFF'.
+  ⤷ Ban     - Set's Add, Remove for Ban 'ON' or 'OFF'.
+  ⤷ guild   - Set's Add, Remove, Update for guild 'ON' or 'OFF'.
+  ⤷ misc    - Set's Integrations Update, Command Permissions Update for misc 'ON' or 'OFF'.
+```
+
+Same as with the Config, but for the server logs. It is your decision what you want to be logged.
 
 ***
 #### Edit Language

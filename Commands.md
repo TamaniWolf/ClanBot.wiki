@@ -38,11 +38,12 @@ info - Commands relating to info.
 ```
 
 Here is something for data friends, the info command.<br>
-currently only 'member', 'channel' and 'message' have options to be used.<br>
 
+Bot: The Bot info's to it self too.<br>
 Member: You can check for info's about yourself or others.<br>
+Server: Check what info's the current server has.<br>
 Channel: Checks on info's about the current channel or other channels.<br>
-Message: checks on info's about the message just send (the command) or other messages.<br>
+Message: Checks on info's about the message just send (the command) or other messages.<br>
 
 ***
 #### Edit Channels
@@ -225,4 +226,5 @@ Volume      - Liter, Milliliter, Pints, Cups, Tablespoons, Teaspoons, Gallons, B
 Weight      - Grams, Kilograms, Milligrams, Metric Tons, Imperial Tons, Pound/lbs, Kilo-pounds, Ounces,
               Quarters, Grains
 Time        - Minutes, Hours, Seconds, Milliseconds, Days, Months, Weeks, Years, Decades, Century's
+Number      - Long Scale, Short Scale
 ```

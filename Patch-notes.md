@@ -9,6 +9,7 @@
   - [3.1.3](Patch-notes#313)<br>
   - [3.9.9](Patch-notes#399)<br>
   - [4.0.1](Patch-notes#401)<br>
+  - [4.7.0](Patch-notes#470)<br>
 - [Release](Patch-notes#release)<br>
   - None<br>
 ***
@@ -142,6 +143,43 @@ Number: 22w37a <br>
 + Fixed Reaction Roles
 + Fixed Stream Up-Time in Announcement
 + Fixed Bot Commands
+```
+
+### 4.7.0
+Date: 2023/03/21 <br>
+Number: 23w12a <br>
+
+```
++ Converted from API version v9 to v10
++ Converted to Slash Commands
++ Added Commands /convert /update /mute /unmute /clear /logs /language
++ Added more Logs to the selection
++ Added Update function
++ Added Dynamic SQLite functions
++ Added Database setup on start
++ Added Database setup on Server Join
++ Added Database erase on Server Leave
++ Added Permission, Color and Language code converter functions
++ Added Channel Type and System Channel Flags converter functions
++ Added Dependencies install check on start up
++ Added new event, command, system and logs handler
++ Added new module handlers
++ Added deployment commands
++ Added 'On/Off' toggle to more functions
++ Fixed outdated Logs
++ Fixed patch-notes format
++ Fixed command formats
++ Fixed command naming
++ Fixed Databases directory structure
++ Fixed Database incompatibility with multiple bots and shards
+- Removed Commands /calendar /level
+- Removed Commands NSFW variables
+- Removed Twitch announcer (Will be added back in later)
+- Removed 'datatoconfig.json'
+- Removed Level and Profile System
+- Removed unused codes that no one has keep track of (No big/semi important functions)
+- Removed unused packages from 'package.json'
+- Removed Nordic God 'Hammersbald' from the Bot
 ```
 
 ## Release

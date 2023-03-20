@@ -4,9 +4,14 @@
   - [Admin Help](commands#admin-help)<br>
   - [Ping](commands#ping)<br>
   - [Info](commands#info)<br>
+  - [Patchnotes](commands#patchnotes)<br>
+  - [Update](commands#update)<br>
+  - [Clear](commands#clear)<br>
+  - [Mute and Unmute](commands#mute-and-unmute)<br>
   - [Edit Channels](commands#edit-channels)<br>
   - [Edit Config](commands#edit-config)<br>
   - [Edit Language](commands#edit-language)<br>
+  - [Edit Logs](commands#edit-logs)<br>
   - [Edit Reaction](commands#edit-reaction)<br>
   - [Edit Roles](commands#edit-roles)<br>
 - [Member](Commands#member)<br>
@@ -44,6 +49,40 @@ Member: You can check for info's about yourself or others.<br>
 Server: Check what info's the current server has.<br>
 Channel: Checks on info's about the current channel or other channels.<br>
 Message: Checks on info's about the message just send (the command) or other messages.<br>
+
+***
+#### Patchnotes
+```
+patchnotes - Command relating to the patchnotes.
+  ⤷ help - Displays this help text.
+  ⤷ list - A list of Patchnotes.
+  ⤷ get  - Getting the info of one patchnote.
+```
+
+***
+#### Update
+```
+update - Command relating to the updates.
+  ⤷ help  - Displays this help text.
+  ⤷ info  - Info's on the update.
+  ⤷ check - Check for new updates.
+  ⤷ run   - run the new update.
+```
+
+A somewhat better way of getting new updates.
+***
+#### Clear
+```
+clear - Clear's an set amount of messages in a channel.
+        Can also be set to only one Member.
+```
+
+***
+#### Mute and Unmute
+```
+mute   - Mutes a Member so they can't write/speak in the server for some time.
+unmute - Unmutes a Member so they can again write/speak in the server.
+```
 
 ***
 #### Edit Channels
@@ -113,6 +152,24 @@ language - Commands relating to language.
   ⤷ set  - Set's a supported language for text output.
 ```
 > **Note**: Language's are currently only partially supported.
+
+***
+#### Edit Logs
+```
+logs - Commands relating to logs.
+  ⤷ help    - Displays this help text.
+  ⤷ list    - A list of set Logs.
+  ⤷ channel - Logs for channel actions.
+  ⤷ emoji   - Logs for emoji actions.
+  ⤷ message - Logs for message actions.
+  ⤷ roles   - Logs for roles actions.
+  ⤷ invite  - Logs for invite actions.
+  ⤷ event   - Logs for event actions.
+  ⤷ member  - Logs for member actions.
+  ⤷ ban     - Logs for ban actions.
+  ⤷ guild   - Logs for guild actions.
+  ⤷ misc    - Logs for misc actions.
+```
 
 ***
 #### Edit Reaction

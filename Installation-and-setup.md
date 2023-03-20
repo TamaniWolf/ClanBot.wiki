@@ -4,8 +4,8 @@
 - [Installation](installation-and-setup#installation)<br>
 - [Getting required tokens](installation-and-setup#getting-required-tokens)<br>
 - [Discord bot application](installation-and-setup#discord-bot-application)<br>
-- [Twitch application](installation-and-setup#twitch-application)<br>
-- [Twitch OAuth token](installation-and-setup#twitch-oauth-token)<br>
+<!--- [Twitch application](installation-and-setup#twitch-application)<br>
+- [Twitch OAuth token](installation-and-setup#twitch-oauth-token)<br>-->
 - [Configuration](installation-and-setup#configuration)<br>
 - [Starting ClanBot](installation-and-setup#starting-clanbot)<br>
 - [Inviting ClanBot](installation-and-setup#inviting-clanbot)<br>
@@ -40,16 +40,16 @@ And to get the dependence packages in the bot:
 
 You will need:
 `DISCORD_BOT_TOKEN`
-`TWITCH_CLIENT_ID`
+<!--`TWITCH_CLIENT_ID`
 `TWITCH_CLIENT_SECRET`
-`TWITCH_OAUTH_TOKEN`
+`TWITCH_OAUTH_TOKEN`-->
 Note that you will need to set up some external applications:
 
 #### Discord bot application
 Your Discord bot needs to be registered as an application, and you will need a bot token  (`DISCORD_BOT_TOKEN` in .env).     
 Follow [this guide](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token) for more information.
 
-#### Twitch application
+<!--#### Twitch application
 To connect to the Twitch API, you will need to register a new application in the [Twitch Developers Console](https://dev.twitch.tv/console/apps).
 
 Click on 'Register Your Application' and give it a name,
@@ -72,13 +72,13 @@ You will be redirected and asked to `authorize` on which you will need to click.
 
 You can grab the `access_token=<YOUR_ACCESS_TOKEN>=&token_type=bearer` from the redirect URL in your browser, and store it as `TWITCH_OAUTH_TOKEN` in .env .
 
-You will also need the `client_secret`. Those you find at the Twitch developer console, in the Application where you need to generate one by clicking on `New Secret`.
+You will also need the `client_secret`. Those you find at the Twitch developer console, in the Application where you need to generate one by clicking on `New Secret`.-->
 
 ### Configuration
  
 To configure ClanBot, use the included `config.json` and `.env` and enter or customize the values in the file.
 
-```json
+<!--```json
 {
   "twitch_channels": "<REPLACE_ME>, <REPLACE_ME_2>",
   "discord_mentions": {
@@ -87,7 +87,7 @@ To configure ClanBot, use the included `config.json` and `.env` and enter or cus
   },
   "twitch_check_interval_ms": 60000
 }
-```    
+```    -->
 ```
 //For Settings in .env use (process.env.) and (config.) in Config.json
 //-- Clan Assistant --//
@@ -95,12 +95,12 @@ TOKEN = <REPLACE_ME>
 PREFIX = c.
 CLIENTID = <REPLACE_ME>
 GUILDID = <REPLACE_ME>
-
-//-Twitch
+```
+<!--//-Twitch
 DISCORD_ANNOUNCE_CHANNEL = <REPLACE_ME>
 TWITCH_CLIENT_ID = <REPLACE_ME>
 TWITCH_CLIENT_SECRET = <REPLACE_ME>
-```
+```-->
 Configuration options explained:
 
 .env
@@ -108,15 +108,15 @@ Configuration options explained:
 |---|---------|-----------|
 |`TOKEN`|☑|Your bot token, via Discord developer portal.|
 |`PREFIX`|☑|Your bot prefix, to execute commands.|
-|`DISCORD_ANNOUNCE_CHANNEL`|☑|Channel name to post stream announcements in. Make sure the bot has permissions to post here.|
+<!--|`DISCORD_ANNOUNCE_CHANNEL`|☑|Channel name to post stream announcements in. Make sure the bot has permissions to post here.|
 |`TWITCH_CLIENT_ID`|☑|Client ID for your Twitch app, via developer portal.|
-|`TWITCH_CLIENT_SECRET`|☑|Client Secret of your Twitch app, via developer portal.|
+|`TWITCH_CLIENT_SECRET`|☑|Client Secret of your Twitch app, via developer portal.|-->
 
-config.json
+<!--config.json
 |Key|Required?|Description|
 |---|---------|-----------|
 |`discord_mentions`| |This maps channel names to the Discord @ you want to send, such as a role or `everyone`. If a channel is missing here, no @ is used. Note: once the message is updated, the @ is always removed to prevent spamming users with notifications.|
-|`twitch_check_interval_ms`| |How often to poll the Twitch API and send or update live embeds.|
+|`twitch_check_interval_ms`| |How often to poll the Twitch API and send or update live embeds.|-->
 
 ### Starting ClanBot
 

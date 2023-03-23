@@ -20,8 +20,8 @@ https://nodejs.org/en/download/
 
 ### Installation
 
-To set up Clanbot, download the latest repository ZIP and unzip it.
-Once unzipped, enter the directory and install the dependencies:
+To set up Clanbot, clone with git or download the latest repository ZIP and unzip it.
+Once done, enter the directory and install the dependencies:
 
     cd ClanBot
     npm install
@@ -93,8 +93,6 @@ To configure ClanBot, use the included `config.json` and `.env` and enter or cus
 //-- Clan Assistant --//
 TOKEN = <REPLACE_ME>
 PREFIX = c.
-CLIENTID = <REPLACE_ME>
-GUILDID = <REPLACE_ME>
 ```
 <!--//-Twitch
 DISCORD_ANNOUNCE_CHANNEL = <REPLACE_ME>
@@ -127,10 +125,6 @@ Once the application has been configured, start it using `node` from the install
 Or with pm2.
 
     pm2 start clanbot.js
-
-Or on Linux with script
-
-    ./start.sh
   
 ### Inviting ClanBot
 
